@@ -1,4 +1,4 @@
-documentreference-read-id: DocumentReference-Read-Example
-documentreference-read-patient-id: Patient-Read-Example
-documentreference-read-encounter-id: Encounter-Read-Finished-Example
-documentreference-read-patient-identifier-value: IdentifierValuepatient-read
+documentreference-read-id: 88524d02-3f90-4c68-a555-f1428921f834.in.global
+documentreference-read-patient-id: 7832040376-1.3.6.1.4.1.21367.2005.3.7
+documentreference-read-encounter-id: BeispielBesuch
+documentreference-read-patient-identifier-value: 7832040376-1.3.6.1.4.1.21367.2005.3.7

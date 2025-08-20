@@ -1,8 +1,7 @@
-
 name: dc-testsuite-isik-3
 services:
   tiger-testsuite-isik:
-    image:  europe-west3-docker.pkg.dev/gematik-all-infra-prod/isik/isik3-testsuite:1.2.0-SNAPSHOT
+    image: gematik1/isik3-testsuite
     container_name: isik3-testsuite
     ports:
       - "9010:9010"    # used for the WorkflowUi
@@ -11,7 +10,9 @@ services:
       - ./tiger.yaml:/app/tiger.yaml:ro
       - ./target:/app/report:rw
       - ./testdata:/app/testdata:ro
-      - ./.env:/app/.env:ro
+    env_file: .env
+    environment:
+      - TOKEN=${TOKEN}
 #    depends_on:
 #      - fhirserverImage
 #
